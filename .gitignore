@@ -1,0 +1,9 @@
+backend/.env
+/backend/node_modules
+/mobile-app/.expo/metro/externals/assert
+/mobile-app/.expo/metro/externals
+/mobile-app/.expo
+/mobile-app/node_modules
+mobile-app/package-lock.json
+backend/package-lock.json
+.DS_Store
